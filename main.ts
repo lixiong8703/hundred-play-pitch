@@ -16,7 +16,7 @@
  * C02 [406 chars, 73 words] Lantern Keeper — only light in a town that forgot how to stay lit; relight lamps before the dark swallows them; different streets, shorter flame, one unlit window changes.
  * C03 [386 chars, 68 words] Paper Crane Post — letters that only exist while they fly; fold, catch a gust, steer between rooftops; wind/rooftops/letters reshuffle, each delivery unlocks a new fold.
  * C04 [346 chars, 63 words] Echo Garden — grow music instead of vegetables; plant a humming seed, water with rhythm; different notes, rain on a different beat, garden remembers your best melody.
- * C05 [418 chars, 72 words] The Last Librarian — books rewrite themselves overnight, only you notice; pull a book that changed its ending, chase runaway characters, shelve before it escapes; new shelf rewrites, new character escapes, locked room opens a crack wider. CHAMPION.
+ * C05 [422 chars, 72 words] The Unfinished Library — books rewrite themselves overnight, only you notice; pull a book that changed its ending, chase runaway characters, shelve before it escapes; new shelf rewrites, new character escapes, locked room opens a crack wider. CHAMPION.
  * C06 [375 chars, 70 words] Ghost Cartographer — map a house that rearranges every time you blink; sketch a room, mark the moved door, sprint through; new floor plan, new ghost, new exit that appears when you stop looking.
  * C07 [380 chars, 66 words] Soup Alchemist — one wrong pinch and soup turns into a weather forecast; taste broth, toss three mystery ingredients, serve before boil-over; new moods/allergies, pantry restocks at random, recipe mutates.
  * C08 [370 chars, 63 words] Umbrella Repair — fix umbrellas for a city that only rains when it matters; patch ribs, hand back before the first drop; different damage/customers/rain, bench unlocks one new tool per storm survived.
@@ -41,13 +41,13 @@
  * R1 — M8 C15 beats C16 (crit 2: climbing one rank to the top row is a clearer pull than a new crop asking for different rain).
  * QF — M9 C01 beats C03 (crit 4 by a hair: grill-before-the-wave is the more concrete first 30 seconds; both strong on 2 and 3).
  * QF — M10 C05 beats C08 (crit 3: self-rewriting books are far more original than umbrella repair).
- * QF — M11 C12 beats C10 (crit 3: memory candles are more original than a river ferry).
+ * QF — M11 C10 vs C12: C12 wins (crit 3: memory candles are more original than a river ferry).
  * QF — M12 C14 beats C15 (crit 3: the last-seeds vault is more distinctive than a night-market stall).
  * SF — M13 C05 beats C01 (crit 2 near-tie, three systems + a pull each; crit 3: self-rewriting books are more original than tide-timer cooking).
  * SF — M14 C12 beats C14 (crit 3 by a hair: memory candles edge the seed vault on originality).
- * F  — M15 C05 beats C12 (crit 2: three changing systems vs two + progress; crit 4: the chase-and-shelve loop is more vivid than melt-stir-pour).
+ * F  — M15 C05 beats C12 (crit 2 near-tie: both carry three changing systems — C12's are a new memory and scent per customer, the daily wax market, and one more lit window per candle sold; C05's locked room opening a crack wider is the stronger long-term pull; crit 4: chase-and-shelve more vivid than melt-stir-pour).
  *
- * Champion: C05 — The Last Librarian. 4 lines, 72 words, 418 characters,
+ * Champion: C05 — The Unfinished Library. 4 lines, 72 words, 422 characters,
  * 418 bytes, no trailing newline (so the file is exactly four lines).
  */
 
@@ -55,7 +55,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const PITCH = [
-  'Name: The Last Librarian',
+  'Name: The Unfinished Library',
   'Hook: The books rewrite themselves overnight, and only you notice.',
   'Core loop: In the first thirty seconds you pull a book that changed its ending, chase its runaway characters through the shelves, and shelve it before it escapes.',
   'Why replay: Every night a new shelf rewrites, a new character escapes, and the library\'s one locked room opens a crack wider, so the story never ends the same way.',
