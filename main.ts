@@ -49,6 +49,38 @@
  *
  * Champion: C05 — The Unfinished Library. 4 lines, 72 words, 422 characters,
  * 418 bytes, no trailing newline (so the file is exactly four lines).
+ *
+ * Tournament results overview (all 16 candidates, by how far each went):
+ * - Champion: C05 The Unfinished Library — won M3, M10, M13, M15; never
+ *   needed a criterion past crit 4, and its locked-room pull was the deciding
+ *   edge twice (M3 on crit 2, M15 on crit 2 near-tie + crit 4).
+ * - Finalist: C12 Candle Maker — won M6, M11, M14, all on crit 3
+ *   (originality); lost the final when its three changing systems only tied
+ *   C05's on crit 2 and its melt-stir-pour loop read less vivid on crit 4.
+ * - Semifinalists: C01 Tidepool Chef (won M1, M9; out in M13 — tied C05 on
+ *   crit 2 systems-plus-pull, lost on crit 3 originality) and C14 Seed
+ *   Banker (won M7, M12; out in M14 on crit 3 by a hair).
+ * - Quarterfinalists: C03 Paper Crane Post (won M2; out in M9 on crit 4 —
+ *   its first 30 seconds read less concrete than grill-before-the-wave),
+ *   C08 Umbrella Repair (won M4; out in M10 on crit 3), C10 Ferry Captain
+ *   (won M5; out in M11 on crit 3), C15 Night Market Cook (won M8; out in
+ *   M12 on crit 3).
+ * - Out in round 1: C02 Lantern Keeper (M1, crit 2), C04 Echo Garden (M2,
+ *   crit 2 by a hair), C06 Ghost Cartographer (M3, crit 2 by a hair),
+ *   C07 Soup Alchemist (M4, crit 2 — mutation without a draw-back pull),
+ *   C09 Moth Collector (M5, crit 2/4 — "smells your bluff" read murky),
+ *   C11 Pigeon Postmaster (M6, crit 3), C13 Kite Thief (M7, crit 2/3),
+ *   C16 Cloud Shepherd (M8, crit 2).
+ * - Round shape: the round of 16 was decided almost entirely on crit 2
+ *   (replayability) — seven of eight matches — because every candidate
+ *   passed crit 1 (four lines, one original game) and most pairs separated
+ *   first on how concrete the run-to-run pull is. From the quarterfinals on,
+ *   crit 3 (originality) decided five of the remaining seven matches: once
+ *   the survivors all had strong replay systems, the more original premise
+ *   was the separator. Crit 4 (clarity) was the first decider only in M9
+ *   and returned as the final's second decider in M15; crit 5
+ *   (buildability) never decided a match — no surviving pair was still tied
+ *   by then.
  */
 
 import { mkdirSync, writeFileSync } from 'node:fs';
